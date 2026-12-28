@@ -8,6 +8,7 @@ Module=modTimer; modTimer.bas
 Startup="Sub Main"
 HelpFile=""
 ExeName32="WindowFun23.exe"
+Path32=".."
 Command32=""
 Name="WindowFun23"
 HelpContextID="0"
